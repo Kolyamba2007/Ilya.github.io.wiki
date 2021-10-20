@@ -14,3 +14,20 @@ IDF0:
 
 Диаграмма прецедентов:
 # ![IFD0](https://sun9-88.userapi.com/impg/dbjCBOLLpMxqsRQ9O33_N1fjy79jaot_j00-ZQ/huhrgzUUP0Y.jpg?size=746x205&quality=96&sign=708b74200bb48071bfed7af979bd8bca&type=album)
+
+[Лабораторная работа №2](#)
+
+IDF0:
+![IFD0](https://sun9-42.userapi.com/impg/tTAD8Yr3UWlIjLpWNKYiomnF55l1kT4u13Oh3w/ndL62OLO59w.jpg?size=1023x707&quality=96&sign=6ce751c209eacf6d96135064d1d21909&type=album)
+Декомпозиция:
+![IFD0](https://sun9-17.userapi.com/impg/law4RlF0OsHwyqMypY6QJNUiXEPsuxAOtSZDgA/Ef_EAU0k6SQ.jpg?size=1023x707&quality=96&sign=54fbc96cff76d5e1a6dd11ef955300a2&type=album)
+* А1 - Сформулировать идею рисунка
+* А2 - Создать набросок
+* А3 - Закончить рисунок
+DFD-диаграмма:
+![IFD0](https://sun9-81.userapi.com/impg/OPv1eNIi2xoI3lW0-18xYuW79_ImkYpgiz7Ilw/9UzoN8QoJB4.jpg?size=1023x707&quality=96&sign=2a3744d2f13141af6dbf91d21588c5d3&type=album)
+Художник проверяет результат работы нейросети:
+* Если результат работы удовлетворительный, то выполнение подтверждается
+* Если результат работы неудовлетворительный, то результат корректируется и отправляется на повторный цикл обработки
+Диаграмма прецедентов:
+![IFD0](https://sun9-31.userapi.com/impg/xi-15rQR8FsNu9sX-AbJ6fgA3qKeuDE4mnZKrw/o_fDrOh69aA.jpg?size=1133x89&quality=96&sign=3ede33f9d64e815c7e95c4dbca1f0f2f&type=album)
