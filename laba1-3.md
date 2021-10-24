@@ -46,4 +46,4 @@ DFD-диаграмма (блок: закончить рисунок):
 * Художник добавляет тэги к рисунку
 
 ER - диаграмма:
-![IFD0](https://sun9-34.userapi.com/impg/6oPV0iODqtPbwDdIlwh1fo2vFLUSAXzAnAB4mA/7FdZjX6tRPs.jpg?size=1129x1079&quality=96&sign=22e544d1e6ca18ac3fde2bce11a1cbc4&type=album)
+![IFD0](https://sun9-47.userapi.com/impg/XQiHFXGkQDKwyW79dnfjWkpyBMXvtaNLIurAcw/pP2jJ95Qr14.jpg?size=1193x1170&quality=96&sign=50eba8b5ef8274ba9425855473f46c58&type=album)
