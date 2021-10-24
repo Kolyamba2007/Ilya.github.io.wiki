@@ -36,6 +36,7 @@ DFD-диаграмма:
 
 DFD-диаграмма (блок: закончить рисунок):
 ![IFD0](https://sun9-14.userapi.com/impg/VDhhLJ5TM82Z0-iaNpzUVZrMTgK4umdkanzhNQ/UL-HUC3NYcQ.jpg?size=1023x707&quality=96&sign=b7af18beb3c7aa28495571f8ef58b96b&type=album)
+
 Диаграмма последовательности:
 ![IFD0](https://sun9-77.userapi.com/impg/zyQbjd1cP2_LOJZDjtWjaF3bwfGl3QOSTmgpXg/Q6ZbiCt3Kgc.jpg?size=929x422&quality=96&sign=9b5c087d24e64d07fc2fd82566831168&type=album)
 * Художник обрисовывает эскиз
@@ -43,5 +44,6 @@ DFD-диаграмма (блок: закончить рисунок):
 * Художник сохраняет рисунок
 * Художник загружает рисунок на онлайн-сервис
 * Художник добавляет тэги к рисунку
+
 ER - диаграмма:
 ![IFD0](https://sun9-34.userapi.com/impg/6oPV0iODqtPbwDdIlwh1fo2vFLUSAXzAnAB4mA/7FdZjX6tRPs.jpg?size=1129x1079&quality=96&sign=22e544d1e6ca18ac3fde2bce11a1cbc4&type=album)
