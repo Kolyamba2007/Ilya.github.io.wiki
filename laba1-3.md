@@ -31,3 +31,17 @@ DFD-диаграмма:
 * Если результат работы неудовлетворительный, то результат корректируется и отправляется на повторный цикл обработки
 Диаграмма прецедентов:
 ![IFD0](https://sun9-31.userapi.com/impg/xi-15rQR8FsNu9sX-AbJ6fgA3qKeuDE4mnZKrw/o_fDrOh69aA.jpg?size=1133x89&quality=96&sign=3ede33f9d64e815c7e95c4dbca1f0f2f&type=album)
+
+[Лабораторная работа №3](#)
+
+DFD-диаграмма (блок: закончить рисунок):
+![IFD0](https://sun9-14.userapi.com/impg/VDhhLJ5TM82Z0-iaNpzUVZrMTgK4umdkanzhNQ/UL-HUC3NYcQ.jpg?size=1023x707&quality=96&sign=b7af18beb3c7aa28495571f8ef58b96b&type=album)
+Диаграмма последовательности:
+![IFD0](https://sun9-77.userapi.com/impg/zyQbjd1cP2_LOJZDjtWjaF3bwfGl3QOSTmgpXg/Q6ZbiCt3Kgc.jpg?size=929x422&quality=96&sign=9b5c087d24e64d07fc2fd82566831168&type=album)
+* Художник обрисовывает эскиз
+* Художник вносит параметры сжатия и расширения
+* Художник сохраняет рисунок
+* Художник загружает рисунок на онлайн-сервис
+* Художник добавляет тэги к рисунку
+ER - диаграмма:
+![IFD0](https://sun9-34.userapi.com/impg/6oPV0iODqtPbwDdIlwh1fo2vFLUSAXzAnAB4mA/7FdZjX6tRPs.jpg?size=1129x1079&quality=96&sign=22e544d1e6ca18ac3fde2bce11a1cbc4&type=album)
